@@ -1,0 +1,29 @@
+# Parser outputs
+*_meshes.json
+ma_parse_report.json
+ma_parse_report.txt
+ma_parse_general_report.json
+ma_parse_general_report.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
